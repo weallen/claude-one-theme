@@ -1,0 +1,27 @@
+{
+  "name": "claude-one-theme",
+  "displayName": "Claude One",
+  "description": "One Dark and One Light themes for VS Code",
+  "version": "1.0.0",
+  "publisher": "claude",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Claude One Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/one-dark-color-theme.json"
+      },
+      {
+        "label": "Claude One Light",
+        "uiTheme": "vs",
+        "path": "./themes/one-light-color-theme.json"
+      }
+    ]
+  }
+}
